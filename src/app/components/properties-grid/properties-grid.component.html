@@ -4,11 +4,12 @@
   data-aos-delay="200"
 >
   <div class="row g-4">
-    <div class="col-lg-6 col-md-6">
-      @for (room of rooms(); track room.id) {
+    @for (room of rooms(); track room.id) {
+      <div class="col-lg-6 col-md-6">
         <app-property-card [room]="room"></app-property-card>
-      }
-    </div>
+      </div>
+    }
+
     <!-- End Property Item -->
   </div>
 </div>

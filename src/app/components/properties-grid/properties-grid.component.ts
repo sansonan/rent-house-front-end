@@ -4,6 +4,7 @@ import { RoomService } from '../../services/room.service';
 import { RoomListParams } from '../../models/room-list-params';
 import { sanitizeIdentifier } from '@angular/compiler';
 import { PropertyCardComponent } from '../property-card/property-card.component';
+import { NgClass } from '../../../../node_modules/@angular/common/common_module.d-NEF7UaHr';
 
 @Component({
   selector: 'app-properties-grid',
