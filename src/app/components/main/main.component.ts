@@ -1,14 +1,12 @@
 import { Component } from '@angular/core';
-import { TitleComponent } from "../title/title.component";
-import { SectionComponent } from "../section/section.component";
+import { TitleComponent } from '../title/title.component';
+import { SectionComponent } from '../section/section.component';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-main',
-  standalone: true,   // ✅ important
-  imports: [TitleComponent, SectionComponent],
+  imports: [TitleComponent, RouterOutlet],
   templateUrl: './main.component.html',
-  styleUrl: './main.component.css'
+  styleUrl: './main.component.css',
 })
-export class MainComponent {
-
-}
+export class MainComponent {}
