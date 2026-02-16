@@ -4,13 +4,21 @@ import { PropertyDetailsComponent } from './components/property-details/property
 
 export const routes: Routes = [
   {
+    path: '',
+    redirectTo: 'properties',
+    pathMatch: 'full',
+  },
+  {
     path: 'properties',
     component: SectionComponent,
-    pathMatch: 'full',
   },
 
   {
     path: 'properties/:id',
     component: PropertyDetailsComponent,
+  },
+  {
+    path: '**',
+    redirectTo: 'properties',
   },
 ];

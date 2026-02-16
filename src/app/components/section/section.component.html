@@ -4,7 +4,7 @@
       <div class="col-lg-8">
         <app-properties-header></app-properties-header>
 
-        <app-properties-grid></app-properties-grid>
+        <app-properties-grid [filter]="filter()"></app-properties-grid>
         <app-properties-list></app-properties-list>
 
         <nav class="mt-5" data-aos="fade-up" data-aos-delay="300">
@@ -13,7 +13,9 @@
       </div>
 
       <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-        <app-properties-sidebar></app-properties-sidebar>
+        <app-properties-sidebar
+          (filterChange)="onFilterChange($event)"
+        ></app-properties-sidebar>
       </div>
     </div>
   </div>
